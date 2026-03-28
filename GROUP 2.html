@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Future Now</title>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* CSS Reset & Variables */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        
+        :root {
+            --primary-green: #4b733b;
+            --dark-green: #38572b;
+            --light-green: #eff2e6;
+            --beige: #f5f3e9;
+            --text-dark: #333333;
+            --text-light: #555555;
+            --font-serif: 'Merriweather', serif;
+            --font-sans: 'Open Sans', sans-serif;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: #ffffff;
+        }
+
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        
+        section { padding: 80px 0; }
+        .bg-beige { background-color: var(--beige); }
+        .bg-light-green { background-color: var(--light-green); }
+
+        .section-title {
+            font-family: var(--font-serif);
+            color: var(--dark-green);
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+        .section-subtitle {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 50px auto;
+            color: var(--text-light);
+            font-size: 16px;
+        }
+
+        /* Header Navigation */
+        header { display: flex; justify-content: space-between; align-items: center; padding: 25px 0; }
+        .logo { font-family: var(--font-serif); font-size: 28px; font-weight: 700; color: var(--dark-green); }
+        nav ul { display: flex; list-style: none; gap: 30px; }
+        nav a { text-decoration: none; color: var(--text-dark); font-weight: 600; font-size: 15px; transition: 0.3s; }
+        nav a:hover { color: var(--primary-green); }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1920&q=80') center/cover;
+            height: 450px;
+            display: flex; flex-direction: column; justify-content: center; align-items: center;
+            text-align: center; color: white; border-radius: 8px; margin-bottom: 40px;
+        }
+        .hero h1 { font-family: var(--font-serif); font-size: 48px; margin-bottom: 15px; }
+        .hero p { font-size: 20px; margin-bottom: 30px; max-width: 600px; }
+        
+        .btn {
+            background-color: var(--primary-green); color: white; text-decoration: none;
+            padding: 14px 32px; font-size: 16px; font-weight: 600; border-radius: 6px; transition: 0.3s;
+            display: inline-block;
+        }
+        .btn:hover { background-color: var(--dark-green); }
+
+        /* Grids */
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+        .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 30px; }
+        
+        /* Cards */
+        .info-card {
+            background: white; padding: 30px; border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05); text-align: left;
+        }
+        .info-card i { font-size: 32px; color: var(--primary-green); margin-bottom: 15px; }
+        .info-card h3 { font-family: var(--font-serif); margin-bottom: 10px; color: var(--dark-green); }
+
+        /* Tips List */
+        .tips-list { list-style: none; }
+        .tips-list li { margin-bottom: 20px; display: flex; align-items: flex-start; gap: 15px; }
+        .tips-list i { color: var(--primary-green); font-size: 24px; margin-top: 5px; }
+
+        /* Gallery */
+        .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .gallery-img { width: 100%; height: 250px; object-fit: cover; border-radius: 8px; }
+
+        /* CTA Section */
+        .cta-section {
+            background-color: var(--dark-green); color: white; text-align: center;
+            padding: 80px 20px; border-radius: 8px; margin-bottom: 40px;
+        }
+        .cta-section h2 { font-family: var(--font-serif); font-size: 36px; margin-bottom: 20px; color: white;}
+        .cta-section p { font-size: 18px; margin-bottom: 30px; }
+        .cta-section .btn { background-color: white; color: var(--dark-green); }
+        .cta-section .btn:hover { background-color: var(--beige); }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header { flex-direction: column; gap: 15px; }
+            .grid-2, .gallery-grid { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 36px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo">Green Future Now</div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#tips">Tips</a></li>
+                    <li><a href="#campaigns">Campaigns</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div id="home" class="hero">
+            <h1>Small Actions, Big Impact</h1>
+            <p>Our planet is facing challenges like pollution, extreme climate shifts, and overflowing waste. But together, we can protect our home for future generations.</p>
+            <a href="#cta" class="btn">Join the Movement</a>
+        </div>
+    </div>
+
+    <section id="about" class="bg-beige">
+        <div class="container">
+            <h2 class="section-title">Understanding the Crisis</h2>
+            <p class="section-subtitle">To fix the problem, we first need to understand it. Here is a look at the major environmental issues our planet faces today.</p>
+            
+            <div class="grid-4">
+                <div class="info-card">
+                    <i class="fa-solid fa-temperature-arrow-up"></i>
+                    <h3>Climate Change</h3>
+                    <p>The Earth is getting warmer due to trapped greenhouse gases. This leads to extreme weather, melting ice caps, and rising sea levels.</p>
+                </div>
+                <div class="info-card">
+                    <i class="fa-solid fa-tree-city"></i>
+                    <h3>Deforestation</h3>
+                    <p>Millions of trees are cut down daily for agriculture and development, destroying animal habitats and reducing the oxygen we breathe.</p>
+                </div>
+                <div class="info-card">
+                    <i class="fa-solid fa-bottle-water"></i>
+                    <h3>Plastic Pollution</h3>
+                    <p>Tons of non-biodegradable plastic end up in our oceans every year, harming marine life and entering our food chain.</p>
+                </div>
+                <div class="info-card">
+                    <i class="fa-solid fa-paw"></i>
+                    <h3>Loss of Biodiversity</h3>
+                    <p>Because of pollution and habitat loss, countless species of plants and animals are facing extinction at an alarming rate.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tips">
+        <div class="container grid-2">
+            <div>
+                <h2 class="section-title" style="text-align: left;">How You Can Help</h2>
+                <p style="margin-bottom: 25px; color: var(--text-light);">You don't need to change the world overnight. Simple, everyday habits make a massive difference.</p>
+                <ul class="tips-list">
+                    <li>
+                        <i class="fa-solid fa-recycle"></i>
+                        <div>
+                            <strong>Reduce, Reuse, Recycle:</strong> Cut down on what you throw away. Repurpose old items and recycle paper, glass, and electronics.
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-lightbulb"></i>
+                        <div>
+                            <strong>Save Water & Electricity:</strong> Turn off taps while brushing your teeth, fix leaks, and switch off lights when leaving a room.
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <div>
+                            <strong>Avoid Single-Use Plastics:</strong> Bring your own reusable shopping bags, water bottles, and coffee cups.
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-seedling"></i>
+                        <div>
+                            <strong>Plant Trees:</strong> Trees provide food, oxygen, and absorb carbon dioxide. Plant one in your yard or join a local group.
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="info-card bg-light-green" style="box-shadow: none;">
+                <h2 class="section-title" style="text-align: left;">Why It Matters</h2>
+                <p style="margin-bottom: 15px;">Caring for the environment isn't just about saving nature; it's about securing our own future.</p>
+                <ul class="tips-list">
+                    <li><i class="fa-solid fa-wind"></i> <strong>Cleaner Air & Water:</strong> Less pollution means safer drinking water and healthier lungs.</li>
+                    <li><i class="fa-solid fa-heart-pulse"></i> <strong>Better Health:</strong> A clean environment prevents diseases and improves overall mental and physical well-being.</li>
+                    <li><i class="fa-solid fa-dove"></i> <strong>Protection of Life:</strong> Keeping ecosystems balanced ensures animals, plants, and humanity can thrive together.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-beige">
+        <div class="container">
+            <h2 class="section-title">Our World in Focus</h2>
+            <p class="section-subtitle">A glimpse of the beauty we are trying to save, and the reality of the work that needs to be done.</p>
+            
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1425913397330-cf8af2ff40a1?auto=format&fit=crop&w=600&q=80" alt="Beautiful lush forest" class="gallery-img">
+                <img src="https://images.unsplash.com/photo-1611284446314-60a58ac0deb9?auto=format&fit=crop&w=600&q=80" alt="Plastic waste on a beach" class="gallery-img">
+                <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=600&q=80" alt="Volunteers working together" class="gallery-img">
+            </div>
+        </div>
+    </section>
+
+    <section id="campaigns">
+        <div class="container">
+            <h2 class="section-title">Current Campaigns</h2>
+            <p class="section-subtitle">Get involved in your local community. Here are some of the activities we organize year-round.</p>
+            
+            <div class="grid-4">
+                <div class="info-card">
+                    <i class="fa-solid fa-tree"></i>
+                    <h3>Tree Planting Events</h3>
+                    <p>Join us every spring to reforest local parks and damaged hillsides. Tools and saplings provided!</p>
+                </div>
+                <div class="info-card">
+                    <i class="fa-solid fa-water"></i>
+                    <h3>Clean-up Drives</h3>
+                    <p>We organize monthly coastal and river clean-ups to prevent plastic from entering the deep ocean.</p>
+                </div>
+                <div class="info-card">
+                    <i class="fa-solid fa-school"></i>
+                    <h3>Eco-School Projects</h3>
+                    <p>We partner with schools to teach kids about composting, recycling, and building community gardens.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+</body>
+</html>
+
+<div class="container">
+        <section id="cta" class="cta-section">
+            <h2>Start Caring Today</h2>
+            <p>The Earth does not belong to us; we belong to the Earth. Share this message and help us make a difference.</p>
+            <div style="display: flex; gap: 15px; justify-content: center;">
+                <a href="#" class="btn">Join Us Now</a>
+                <a href="#" class="btn" style="background: transparent; border: 2px solid white; color: white;">Share This Message</a>
+            </div>
+        </section>
+    </div>
+
+    <footer style="background-color: #f9f9f9; padding: 40px 0; border-top: 1px solid #ddd; margin-top: 20px;">
+        <div class="container" style="text-align: center;">
+            <div style="display: inline-block; text-align: left; background: white; padding: 20px 40px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+                <h4 style="font-family: 'Merriweather', serif; color: #38572b; margin-bottom: 10px; border-bottom: 2px solid #4b733b; display: inline-block;">Project Team</h4>
+                <p style="margin: 10px 0 5px 0;"><strong>Leader:</strong> Martinez, Charlene Anne</p>
+                <p style="margin: 0; color: #555;"><strong>Members:</strong></p>
+                <ul style="list-style: none; padding-left: 0; color: #555;">
+                    <li>De Leon, Princess Aimee</li>
+                    <li>Ecalde, Mark Daniel</li>
+                    <li>Accad, Chrisha</li>
+                    <li>Petalcorin, Cythie Jane</li>
+                </ul>
+            </div>
+            <p style="margin-top: 20px; font-size: 14px; color: #888;">&copy; 2026 Green Future Now. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
